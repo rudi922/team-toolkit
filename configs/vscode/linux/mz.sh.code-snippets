@@ -1,0 +1,23 @@
+// ~/.config/Code/User/snippets/
+// 🏷️ Linux-Bash-Snippets
+// 🧩 Code-Blöcke für bash-Skripte
+// 🗓️ Version: 2026-11-29 17:03:21
+{
+    "mzshScriptPathMessage": {
+        "scope": "shellscript",
+        "prefix": "mzshScriptPathMessage",
+        "body": [
+            "# Hinweis, dass das Skript geladen wurde" ,
+            "printf '\\\\033[32;40mscript loaded: %s\\\\033[0m\\\\n' \"\\$(realpath -- \"\\${BASH_SOURCE[0]\\}\")\""
+        ],
+        "description": "Anweisung dient der Kontrolle, ob das Skript geladen wird."
+    },
+    "mzshShebang": {
+        "scope": "shellscript",
+        "prefix": "mzshShebang",
+        "body": [
+            "#!/usr/bin/env bash"
+        ],
+        "description": "Shebang für Bash-Skripte."
+    }
+}
