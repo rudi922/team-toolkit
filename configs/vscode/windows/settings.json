@@ -1,13 +1,16 @@
 {
     // =========================================================================
     // VS Code User Settings (Windows)
-    // Version: 2026-11-02 06:57:04
+    // Version: 2026-11-30 13:42:03
     // VSCode: 1.143.1
     //
     // Ziel:
     // - stabile, wartbare Konfiguration
     // - saubere Markdown-Umgebung
     // - keine unnötigen Automatismen
+    //
+    // Historie:
+    // 2026-11-30 13:42:03  files.associations "*.hsv": "dynamic csv"
     // =========================================================================
 
 
@@ -60,7 +63,8 @@
 
     "files.associations": {
         "*.ps1": "powershell",
-        "*.psv": "csv (pipe)"
+        "*.psv": "csv (pipe)",
+        "*.hsv": "dynamic csv"
     },
 
 
@@ -161,8 +165,8 @@
     "security.workspace.trust.untrustedFiles": "open",
 
     "security.allowedUNCHosts": [
-        "[[PH001]]",
-        "[[PH002]]"
+        "ks00dat30",
+        "ks00dat04"
     ],
 
 
