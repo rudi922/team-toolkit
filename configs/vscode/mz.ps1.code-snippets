@@ -1,0 +1,15 @@
+// ~/.config/Code/User/snippets/
+// 🏷️ Ps1-Snippets
+// 🧩 Code-Blöcke für ps1-Skripte
+// 🗓️ Version: 2026-12-11 07:30:00
+{
+    "mzPs1ScriptPathMessage": {
+        "scope": "powershell",
+        "prefix": "mzPs1ScriptPathMessage",
+        "body": [
+            "# Hinweis, dass das Skript geladen wurde",
+            "Write-Host \"script loaded: \\$PSCommandPath\" -ForegroundColor Green -BackgroundColor Black"
+        ],
+        "description": "Anweisung dient der Kontrolle, ob das Skript geladen wird."
+    }
+}
